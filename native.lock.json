@@ -2,10 +2,10 @@
   "_about": "ビルドの前に scripts/windows/fetch_native.ps1（setup_build.ps1 から）がこの版を取ってきて置く。版を上げるときは tag・version・sha256 を releases-channel の Release の値に書き換える。place の「フォルダ/」は zip の中の機体の定義（models/<機体>/）の置き場。",
   "hakodrone": {
     "repo": "hako-community/releases-channel",
-    "tag": "hakodrone-v1.4.0",
-    "version": "1.4.0",
+    "tag": "hakodrone-v1.4.1",
+    "version": "1.4.1",
     "asset": "hakodrone-windows-x86_64.zip",
-    "sha256": "57f7497478deb3933badf20baaa31907326040b2497e61442b7b744ff504ea02",
+    "sha256": "6e4b693cd5df3b50a7063ab6f627d2e7072410d39477563743152079efe879c4",
     "dest": "ThirdParty/HakoDrone/Win64",
     "place": {
       "models/courses_drone/": "SimModels/courses_drone"
@@ -13,10 +13,10 @@
   },
   "hakodrone_android": {
     "repo": "hako-community/releases-channel",
-    "tag": "hakodrone-v1.4.0",
-    "version": "1.4.0",
+    "tag": "hakodrone-v1.4.1",
+    "version": "1.4.1",
     "asset": "hakodrone-android-arm64.zip",
-    "sha256": "308675333b81fc38e390062508ed838526711202ef91fe975298d9e96f09e39c",
+    "sha256": "26c14ed5d461506d393ac2b213d249e02b3177a46c6905ec443c83c00d4b1e38",
     "dest": "ThirdParty/HakoDrone/Android/arm64-v8a"
   }
 }
